@@ -10,11 +10,6 @@
 Dashboard, ESPHome device, setup and updates for any wall panel. Everything else is a pane: voice,
 music, Zigbee/Thread, or one you write.
 
-> [!NOTE]
-> Not released yet. Glassworks is being split out of
-> [S1 Unleashed](https://github.com/GlassworksHQ/aqara-s1-unleashed), which installs on the Aqara S1
-> Plus today.
-
 ### How it fits
 
 <table>
@@ -59,14 +54,6 @@ music, Zigbee/Thread, or one you write.
     <td>The installer. Runs in the browser, over USB.</td>
   </tr>
 </table>
-
-### Frames
-
-| Device | Status |
-|---|---|
-| Aqara S1 Plus | β Beta, as [S1 Unleashed](https://github.com/GlassworksHQ/aqara-s1-unleashed) |
-| lululemon Studio Mirror | Planned |
-| Generic Android | Planned |
 
 ### Why MPL-2.0
 
